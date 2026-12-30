@@ -2,3 +2,22 @@ part_id,part_name,category,unit_cost,current_stock,min_required,weekly_used,last
 P01,Ceiling Fan Capacitor 2.5mfd,Fan Repair,25,3,10,8,12,Fast moving in repair
 P02,LED Bulb 9W B22,Lighting,45,14,10,6,5,Steady walk-in sale
 P03,Iron Thermostat Plate,Iron Repair,60,1,4,3,20,Urgent shortage
+P04,Ceiling Fan Capacitor 3.15mfd,Fan Repair,32,2,8,5,15,Used in heavy and old fans
+P05,Fan Bearing 6201ZZ,Fan Repair,40,6,10,4,18,Common fan servicing part
+P06,Fan Bearing 6202ZZ,Fan Repair,45,9,8,3,10,Adequate stock
+P07,Mixer Carbon Brush Set,Mixer Repair,35,2,6,4,22,Frequently needed
+P08,Mixer Coupling Nylon,Mixer Repair,20,12,10,6,7,Fast walk-in replacement
+P09,Mixer Jar Bush Brass,Mixer Repair,30,4,8,5,14,Jar leakage repair
+P10,Cooler Pump 18W Submersible,Cooler Repair,140,1,3,2,25,Seasonal urgent check
+P11,Cooler Fan Blade 16in Plastic,Cooler Repair,110,4,3,1,30,Slow moving in winter
+P12,PVC Insulation Tape Red/Black,Wiring,12,18,15,10,6,Daily use item
+P13,Modular Switch 6A 1-Way,Switchgear,22,7,15,9,11,High demand
+P14,Modular Socket 6A 3-Pin,Switchgear,38,11,10,4,9,Normal stock
+P15,B22 Angle Bulb Holder,Lighting,20,16,12,5,8,Regular sale
+P16,3-Pin Top Plug 6A,Wiring,25,5,10,6,14,Reorder soon
+P17,3-Pin Top Plug 16A Heavy,Wiring,55,2,6,3,19,Used for geysers and irons
+P18,Iron Power Cord Braided 2m,Iron Repair,65,3,5,3,16,Common burn-out issue
+P19,Extension Board 4-Socket 5m,Accessories,180,2,4,2,21,Steady demand
+P20,Soldering Wire 50g Roll,Tools,85,1,2,1,28,Workbench essential
+P21,Voltage Stabilizer Relay 24V,Stabilizer Repair,55,4,6,3,17,For AC and fridge stabilizers
+P22,Indicator Light Neon Red,Switchgear,15,9,8,2,13,Slow moving
