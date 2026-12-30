@@ -1,0 +1,4 @@
+part_id,part_name,category,unit_cost,current_stock,min_required,weekly_used,last_restocked_days_ago,notes
+P01,Ceiling Fan Capacitor 2.5mfd,Fan Repair,25,3,10,8,12,Fast moving in repair
+P02,LED Bulb 9W B22,Lighting,45,14,10,6,5,Steady walk-in sale
+P03,Iron Thermostat Plate,Iron Repair,60,1,4,3,20,Urgent shortage
